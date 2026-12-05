@@ -63,6 +63,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "WL8MBR4M3-1zPaHoJq8qCyQFQHS8ar5jGz-nUxcwxBo",
+  },
 };
 
 export const viewport: Viewport = {
